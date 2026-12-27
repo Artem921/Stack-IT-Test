@@ -1,0 +1,6 @@
+@Stack_IT_Test_HostAddress = http://localhost:5128
+
+GET {{Stack_IT_Test_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
